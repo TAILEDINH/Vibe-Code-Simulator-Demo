@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Production build & packaged installers
+dist/
+dist-demo/
+build/
+out/
+release/
+src-tauri/target/
+target/
+coverage/
+
+# Raw downloaded asset archives (curated runtime assets live in public/ and assets/)
+assets_source/
+*.zip
+
+# Environment & local secrets / Steam credentials
+.env
+.env.*
+!.env.example
+steam_appid.txt
+*.pem
+*.key
+
+# Local game saves, backups, user data & audit outputs
+saves/
+user-data/
+*save_v*.json
+*.sav
+*.bak
+audit*.json
+tauri-audit*.json
+
+# TypeScript, Vite, Vitest, Python & dev caches
+*.tsbuildinfo
+.vite/
+.vitest/
+__pycache__/
+*.pyc
+.aistudio/
+docs/previews/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
